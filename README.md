@@ -4,7 +4,7 @@
 
 **The Python shell: generates a Python host that serves a compiled Orbital program on the native kernel.**
 
-[![CI](https://github.com/almadar-io/orbital-shell-python/actions/workflows/ci.yml/badge.svg)](https://github.com/almadar-io/orbital-shell-python/actions/workflows/ci.yml) [![License: BUSL-1.1](https://img.shields.io/badge/license-BUSL--1.1-blue)](LICENSE)
+[![CI](https://github.com/almadar-io/orbital-shell-python/actions/workflows/ci.yml/badge.svg)](https://github.com/almadar-io/orbital-shell-python/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 </div>
 
@@ -66,4 +66,4 @@ Open gaps are tracked in [Almadar_Gaps.md](Almadar_Gaps.md). Work on `main`; nev
 
 ## License
 
-[Business Source License 1.1](LICENSE): free for non-commercial and evaluation use; converts to Apache-2.0 on the change date.
+[MIT](LICENSE).
