@@ -2,7 +2,7 @@
 name = "orbital-shell-python"
 version = "18.0.0"
 edition = "2021"
-license = "BUSL-1.1"
+license = "MIT"
 repository = "https://github.com/almadar-io/orbital-shell-python"
 description = "Python host for the Orbital compiler - runs a served program on the native kernel"
 
